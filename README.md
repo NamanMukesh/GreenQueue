@@ -1,29 +1,75 @@
-# AWS Cost & Carbon-Aware Scheduler
+# 🌍 AWS Cost & Carbon-Aware Scheduler  
 
-A web-based application that helps users optimize their AWS workloads by selecting the most cost-effective and environmentally friendly regions. The app integrates AWS Pricing API and Climatetrace API to provide users with recommendations based on pricing data and carbon emissions.
-
----
-
-## ✅ Features
-
-- ✅ Integrated with AWS Pricing API to fetch pricing data based on user inputs.
-- ✅ Helps users select cost-efficient AWS regions by comparing prices across multiple regions.
-- ✅ Combines AWS pricing insights with Climatetrace API to recommend regions with lower carbon emissions for greener scheduling.
-- ✅ Secure handling of AWS credentials using environment variables to ensure data safety.
-- ✅ Interactive and responsive UI built with Next.js, allowing users to select services, view region recommendations, and validate inputs.
+A **web-based application** that helps users **optimize their AWS workloads** by selecting the most **cost-effective** and **environmentally friendly** AWS regions.  
+The app integrates the **AWS Pricing API** and **Climatetrace API** to deliver smart recommendations based on **pricing** and **carbon emissions** data.  
 
 ---
 
-## 🚀 Technologies Used
+## 🚀 Features  
 
-- **Next.js** – Framework for building optimized React applications.
-- **AWS Pricing API** – Retrieves pricing information for AWS services in real-time.
-- **Climatetrace API** – Provides regional carbon emissions data to promote sustainable scheduling.
-- **Axios** – Handles API requests between frontend and backend.
-- **Environment Variables** – Stores sensitive keys securely.
-- **React, JavaScript** – Core logic and UI components for smooth user experience.
+✅ **AWS Pricing Integration** – Fetches real-time pricing data based on user inputs.  
+✅ **Cost Optimization** – Compares prices across AWS regions to find the most economical option.  
+✅ **Carbon-Aware Scheduling** – Uses Climatetrace API data to recommend greener AWS regions with lower carbon emissions.  
+✅ **Secure Credentials** – AWS credentials and API keys are securely managed via environment variables.  
+✅ **Interactive UI** – Built with Next.js for a fast, responsive, and intuitive user experience.  
 
 ---
 
-## 📂 Project Structure
+## 🧠 How It Works  
 
+1. Users **select** an AWS service and input their preferences.  
+2. The app **retrieves live pricing data** from the AWS Pricing API.  
+3. It **fetches carbon emissions data** for each region from the Climatetrace API.  
+4. The system **analyzes** both datasets to identify the most **cost-effective and eco-friendly** AWS region.  
+5. Users get **clear recommendations** for deploying sustainable workloads.  
+
+---
+
+## 🛠️ Technologies Used  
+
+| Technology | Purpose |
+|-------------|----------|
+| **Next.js** | Framework for building optimized React applications |
+| **React & JavaScript** | Core frontend logic and interactivity |
+| **AWS Pricing API** | Retrieves real-time AWS pricing details |
+| **Climatetrace API** | Provides carbon emission data by region |
+| **Axios** | Handles HTTP requests efficiently |
+| **Environment Variables (.env)** | Securely stores credentials |
+
+---
+
+## ⚙️ Installation & Setup  
+
+### 1. Clone the repository  
+```bash
+git clone https://github.com/yourusername/aws-cost-carbon-aware-scheduler.git
+cd aws-cost-carbon-aware-scheduler
+```
+### 2. Install dependencies
+```bash
+npm install
+```
+### 3. Set up environment variables
+```bash
+AWS_ACCESS_KEY=your_aws_access_key
+AWS_SECRET_KEY=your_aws_secret_key
+CLIMATETRACE_API_KEY=your_climatetrace_api_key
+```
+### 4. Run the development server
+```bash
+npm run dev
+```
+
+---
+
+## 🌱 Example Use Case
+
+A company wants to deploy an EC2 instance but isn’t sure which AWS region offers the best combination of low cost and low carbon footprint.
+The scheduler compares AWS Pricing and Climatetrace data to recommend the optimal region for deployment.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+If you’d like to contribute, please fork the repository and submit a pull request.
